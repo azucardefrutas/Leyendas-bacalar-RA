@@ -1,0 +1,33 @@
+node_modules/
+# Dependencias (Son muy pesadas y se generan con npm install)
+node_modules/
+jspm_packages/
+
+# Archivos de entorno y seguridad (¡NUNCA los subas!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Salidas de compilación (Carpetas que se crean al hacer el build)
+dist/
+build/
+out/
+.next/
+
+# Archivos del sistema y del editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs de errores
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos grandes de modelos 3D (Opcional)
+# Si tus modelos .glb o .gltf son extremadamente pesados, 
+# a veces es mejor guardarlos en un storage externo (como Supabase Storage)
+# y no en el repo, pero por ahora puedes dejarlos si pesan pocos MB.
