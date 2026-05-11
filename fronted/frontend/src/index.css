@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  background-color: #03045E;
+  /* Fondo oscuro por defecto para resaltar el 3D */
+  color: white;
+}
